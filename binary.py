@@ -5,7 +5,7 @@ def binary(l,key):
     start=0
     end=len(l)-1
     min=0
-    pos=0
+    pos=-1
     com=0
     if len(l)==0:
         pos=0
